@@ -4,8 +4,7 @@ Attribute - label = STRING
 
 Contents - direction?, speed?, (bullet | bulletRef)
 
-Example
-`<fire>
+Example`<fire>
  <direction type="absolute">270</direction>
  <speed>2</speed>
  <bulletRef label="rocket"/>
