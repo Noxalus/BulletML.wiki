@@ -1,4 +1,4 @@
-<bullet> - Defines attributes of a bullet
+bullet - Defines attributes of a bullet
  
 	* Attribute - label = STRING
 
