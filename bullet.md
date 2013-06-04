@@ -1,10 +1,11 @@
 bullet - Defines attributes of a bullet
  
-	* Attribute - label = STRING
+* Attribute - label = STRING
 
-	* Contents - direction?, speed?, (action | actionRef)*
+* Contents - direction?, speed?, (action | actionRef)*
 
-	* Example`
+* Example
+`
 <bullet label="downAccel">
 <direction>270</direction>
 <speed>2</speed>
