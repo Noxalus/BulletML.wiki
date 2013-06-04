@@ -4,7 +4,7 @@
 
 	* Contents - direction?, speed?, (action | actionRef)*
 
-	* Example
+	* Example`
 <bullet label="downAccel">
 <direction>270</direction>
 <speed>2</speed>
@@ -15,7 +15,7 @@
 </accel>
 </action>
 </bullet>
-
+`
 
 
 Defines the initial direction, the initial speed, and the actions of a bullet.
