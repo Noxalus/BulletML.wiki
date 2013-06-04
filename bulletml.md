@@ -1,9 +1,11 @@
-<bulletml> - Defines the BulletML's body
+<bulletml>
+
+Defines the BulletML's body.  This is the top level node!
  
 * Attribute - type = (none | vertical | horizontal)
+
 A "type" attribute specifies that this barrage is for vertical scroll shooting or horizontal scroll shooting.
 
 * Contents - (bullet | action | fire)*
 
-Define the BulletML's body.
-This is the top level node!
+A bulletml element can contain zero or more occurrences of "bullet", "action", "header", or "fire" elements.
