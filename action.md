@@ -7,18 +7,35 @@ Contents - (repeat | fire | fireRef | changeSpeed | changeDirection | accel | wa
 Example
 `
 <action>
-<changeSpeed>
- <speed>0</speed>
- <term>60</term>
-</changeSpeed>
-<wait>60</wait>
-<fire><bullet/></fire>
-<fire>
- <direction type="absolute">330+$rand*25</direction>
- <bulletRef label="downAccel"/>
-</fire>
-<vanish/>
+
+  <changeSpeed>
+
+    <speed>0</speed>
+
+    <term>60</term>
+
+  </changeSpeed>
+
+  <wait>60</wait>
+
+  <fire>
+
+    <bullet/>
+
+  </fire>
+
+  <fire>
+
+    <direction type="absolute">330+$rand*25</direction>
+
+    <bulletRef label="downAccel"/>
+
+  </fire>
+
+  <vanish/>
+
 </action>
+
 `
 
 Defines the action of bullet. The labeled action element is referred by actionRef elements.
