@@ -24,4 +24,9 @@ Example
 `
 
 Defines the action of bullet. The labeled action element is referred by actionRef elements.
-If there is only one top level bullet, it's label is "top".  If there are more than one top level bullet, they are top1 - top10.
+
+Your script has to have actions with the "top" label to work.  These are like the starting point of the script.
+
+If there is only one top level bullet, it's label is "top".
+
+If there are more than one top level bullet, they are top1 - top10.
