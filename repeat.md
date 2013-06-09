@@ -5,7 +5,6 @@ Contents - times, (action | actionRef)
 Example
 
 `
-
 <repeat>
 
   <times>100</times>
@@ -25,7 +24,6 @@ Example
   </action>
   
 </repeat>
-
 `
 
 Run the action X number of times.  
