@@ -5,7 +5,7 @@ Attribute - label = STRING
 Contents - (repeat | fire | fireRef | changeSpeed | changeDirection | accel | wait | vanish | action | actionRef)*
 
 Example
-`
+(({
 <action>
   <changeSpeed>
     <speed>0</speed>
@@ -21,7 +21,7 @@ Example
   </fire>
   <vanish/>
 </action>
-`
+}))
 
 Defines the action of bullet. The labeled action element is referred by actionRef elements.
 
