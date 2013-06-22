@@ -1,8 +1,8 @@
 bullet - Defines attributes of a bullet
  
-* Attribute - label = STRING
+* Attribute - label = [STRING](https://github.com/dmanning23/BulletMLLib/wiki/STRING)
 
-* Contents - direction?, speed?, (action | actionRef)*
+* Contents - [direction](https://github.com/dmanning23/BulletMLLib/wiki/direction)?, [speed](https://github.com/dmanning23/BulletMLLib/wiki/speed)?, ([action ](https://github.com/dmanning23/BulletMLLib/wiki/action)| [actionRef](https://github.com/dmanning23/BulletMLLib/wiki/actionRef))*
 
 * Example
 `
