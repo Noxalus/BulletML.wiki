@@ -1,8 +1,8 @@
 Defines the action of bullet
  
-Attribute - label = STRING
+Attribute - label = [STRING](https://github.com/dmanning23/BulletMLLib/wiki/STRING)
 
-Contents - (repeat | fire | fireRef | changeSpeed | changeDirection | accel | wait | vanish | action | actionRef)*
+Contents - ([repeat](https://github.com/dmanning23/BulletMLLib/wiki/repeat) | [fire](https://github.com/dmanning23/BulletMLLib/wiki/fire) | [fireRef](https://github.com/dmanning23/BulletMLLib/wiki/fireRef) | [changeSpeed ](https://github.com/dmanning23/BulletMLLib/wiki/changeSpeed)| [changeDirection ](https://github.com/dmanning23/BulletMLLib/wiki/changeDirection)| [accel ](https://github.com/dmanning23/BulletMLLib/wiki/accel)| [wait ](https://github.com/dmanning23/BulletMLLib/wiki/wait)| [vanish ](https://github.com/dmanning23/BulletMLLib/wiki/vanish)| [action ](https://github.com/dmanning23/BulletMLLib/wiki/action)| [actionRef](https://github.com/dmanning23/BulletMLLib/wiki/actionRef))*
 
 Example
 `
