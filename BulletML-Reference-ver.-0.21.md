@@ -1,5 +1,3 @@
-# BulletML Reference ver. 0.21
-
 BulletML simple reference.
 
 ## Table of contents
