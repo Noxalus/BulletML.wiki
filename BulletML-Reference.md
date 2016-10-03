@@ -1,4 +1,4 @@
-BulletML simple reference.
+BulletML reference for version  0.21.
 
 ## Table of contents
 
