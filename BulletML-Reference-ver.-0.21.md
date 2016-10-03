@@ -274,7 +274,7 @@ Variables in the referred element are replaced with parameters in [`<param>`](#p
 
 - **Contents**: [`NUMBER`](#number)
 
-Specifies the parameter. This tag should be used when you refer to *bullet* (with [`<bulletRef>`](#bulletRef)), *action* (with [`<actionRef>`](#actionRef)) or *fire* (with [`<fireRef>`](#fireRef)).
+Specifies the parameter. This tag should be used when you refer to *bullet* (with [`<bulletRef>`](#bulletref)), *action* (with [`<actionRef>`](#actionref)) or *fire* (with [`<fireRef>`](#fireref)).
 
 ## STRING
 
