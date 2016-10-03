@@ -135,7 +135,7 @@ Defines the action of bullet. The labeled action element is referred by *actionR
 </fire>
 ```
 
-Fires a bullet to [`<direction>`](#direction) degrees at [`<speed>`](#speed). The labeled fire element is referred by [`<fireRef>`](#fireRef) elements.
+Fires a bullet to [`<direction>`](#direction) degrees at [`<speed>`](#speed). The labeled fire element is referred by [`<fireRef>`](#fireref) elements.
 
 ### `<changeDirection>`
 
