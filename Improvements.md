@@ -128,6 +128,8 @@ Keeping the `sequence` attribute, adding these variable will allow us to do more
 
 It makes a lot more sense if the default direction is `absolute` instead of `aim`.
 
+## Lasers
+
 ## To remove
 
 - Useless attribute `horizontal` or `vertical` in the `bulletml` tag.
