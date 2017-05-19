@@ -32,9 +32,19 @@ RGBA -> between 0 and 1.
 
 #### `<sprite>`
 
+This implies to give a list of specific assets to the instance of BulletML manager. Should we specify the sprite dependencies in the BulletML pattern file?
+
 #### `<changePosition>`
 
 To teleport a bullet to another location.
+
+#### `<changeColor>`
+
+With a `<color>` and a `<term>` nodes. It will be possible to hide a bullet updating its alpha value.
+
+#### `<changeScale>`
+
+### `<changeSprite>`
 
 #### `<trail>`?
 
