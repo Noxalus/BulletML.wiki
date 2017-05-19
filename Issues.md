@@ -4,7 +4,7 @@ It's not possible to create an issue on a fork, and some issues might be related
 
 Example:
 
-```
+```xml
 <?xml version="1.0" ?>
 <!DOCTYPE bulletml SYSTEM "http://www.asahi-net.or.jp/~cs8k-cyu/bulletml/bulletml.dtd">
 <bulletml xmlns="http://www.asahi-net.or.jp/~cs8k-cyu/bulletml">
