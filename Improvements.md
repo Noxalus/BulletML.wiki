@@ -61,7 +61,11 @@ With a `<color>` and a `<term>` nodes. It will be possible to hide a bullet upda
 
 #### `<changeScale>`
 
-### `<changeSprite>`
+#### `<changeSprite>`
+
+Use sprite ID. We need to give a Dictionary<Id, Sprite> as a parameter of the `MoverManager`?
+ 
+No `<term>` tag, the switch takes effect immediately.
 
 #### `<trail>`?
 
@@ -95,7 +99,6 @@ To teleport a bullet to another location.
 #### `<life>`
 
 In ms exactly like for a particle engine. => Or use the existing `<vanish>` tag passing a additional attribute (`none`, `outofbound`, `time`).
-
 
 #### `<bounce>`
 
@@ -216,6 +219,10 @@ Some tags change a bullet state over time (`<changeDirection>`, `<changeSpeed>`,
 ## Default direction
 
 It makes a lot more sense if the default direction is `absolute` instead of `aim`.
+
+## Update original pattern's spawn position
+
+Generally, a pattern is triggered by a moving entity, and it seems logical than if the entity is moving, the pattern's spawn position moves too. Actually, it's not the case, the bullets spawn position is relative to a root bullet fired only once, so even if the moving entity changes its position, the root bullet doesn't move.
 
 ## Lasers
 
