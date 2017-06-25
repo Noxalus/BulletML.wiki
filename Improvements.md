@@ -26,17 +26,34 @@ A BulletML script doesn't have anything related to the graphic part of bullets.
 
 #### `<color>`
 
-RGBA -> between 0 and 1.
+RGBA -> Between 0 and 1. Take the values from `<red>`, `<green>`, `<blue>`, `<alpha>` and `<opacity>` child nodes. If we don't use attributes for these values, it's because we want to be able to use math expression like that:
+
+```
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE bulletml SYSTEM "bulletml.dtd">
+<bulletml>
+  <action label="top">
+    <fire>
+      <bullet>
+        <speed>1</speed>
+        <color>
+          <red>$rand</red>
+          <green>$rand</green>
+          <blue>$rand</blue>
+          <alpha>1.0</alpha>
+          <opacity>0.5</opacity>
+        </color>
+      </bullet>
+    </fire>
+  </action>
+</bulletml>
+```
 
 #### `<scale>`
 
 #### `<sprite>`
 
 This implies to give a list of specific assets to the instance of BulletML manager. Should we specify the sprite dependencies in the BulletML pattern file?
-
-#### `<changePosition>`
-
-To teleport a bullet to another location.
 
 #### `<changeColor>`
 
@@ -69,6 +86,12 @@ Into `<fire>` tag to play sound:
 </fire>
 ```
 
+### Other tags
+
+#### `<changePosition>`
+
+To teleport a bullet to another location.
+
 #### `<life>`
 
 In ms exactly like for a particle engine. => Or use the existing `<vanish>` tag passing a additional attribute (`none`, `outofbound`, `time`).
@@ -92,6 +115,24 @@ Or `<collide>`, to change the bullet's behaviour when it touches the game area b
 
 #### `<offset>`
 
+To be able to spawn a bullet with an offset relative to its original spawn position.
+
+```
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE bulletml SYSTEM "bulletml.dtd">
+<bulletml>
+  <action label="top">
+    <fire>
+      <bullet>
+        <speed>1</speed>
+        <offsetX type="absolute">100</offsetX> <!-- 100 pixels offset on the world X axis -->
+        <offsetY type="relative">-100</offsetY> <!-- -100 pixels offset on the local bullet Y axis -->
+      </bullet>
+    </fire>
+  </action>
+</bulletml>
+```
+
 #### `<main>`
 
 Or `<start>` or `<mainAction>` to remove the specific case of the `<action label="top">`
@@ -110,6 +151,8 @@ Instead of writing `<times>9999</times>`, we should have a specific value (0 or 
     </action>
 </repeat>
 ```
+
+It should be the same behaviour if we omit the `<times>` tag. Make sure to properly raise an error when we parse an infinite loop without `<wait>` tags!
 
 ## New variables
 
@@ -133,6 +176,10 @@ Instead of writing `<times>9999</times>`, we should have a specific value (0 or 
 `$width` and `$height`.
 
 Keeping the `sequence` attribute, adding these variable will allow us to do more things.
+
+### Create mutable variables
+
+BulletML is very clever and simple to use, especially because it's possible to make complex patterns without using custom variables or conditions. But this is also its main limitation, and some patterns are simply impossible to reproduce. Let's take the example of [Touhou Satori's last spell cards](https://youtu.be/iSPGuVxhrqA?t=1m25s): it's just a rotating pattern with a variable angle updated according to time.
 
 ## Default direction
 
