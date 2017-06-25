@@ -217,7 +217,7 @@ It makes a lot more sense if the default direction is `absolute` instead of `aim
 - No root bullet anymore, the only ones bullets that we shoud see is the ones fired by a `<fire>` tag.
 - Replace `<changeDirection>`, `<changeSpeed>` and `<accel>` tags by a global modifier like an `<update>` or a `<change>` tags that can change direction, speed and acceleration at the same time.
 - Remove `<bulletRef>`, `<fireRef>` and `<actionRef>` tags and use already existing `<bullet>`, `<fire>`, `<action>` tags with a `ref` attribute => we can use a kind of inheritance still keeping the useful `<param>` tag.
-- Remove `<times>` tag and make it an attribute of the `<repeat>` tag instead.
+- ~~Remove `<times>` tag and make it an attribute of the `<repeat>` tag instead.~~ => Wrong idea: we can't use math expression into node's attributes.
 - Replace all `<term>` tags by `<time>` (in ms)
 
 
