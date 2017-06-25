@@ -177,11 +177,19 @@ It should be the same behaviour if we omit the `<times>` tag. Make sure to prope
 
 Keeping the `sequence` attribute, adding these variable will allow us to do more things.
 
+### Time
+
+`$gameTime` and `$patternTime`
+
+### Distance to player
+
+`$playerDistance`, specific to each bullet.
+
 ### Create mutable variables
 
 BulletML is very clever and simple to use, especially because it's possible to make complex patterns without using custom variables or conditions. But this is also its main limitation, and some patterns are simply impossible to reproduce. Let's take the example of [Touhou Satori's last spell cards](https://youtu.be/iSPGuVxhrqA?t=1m25s): it's just a rotating pattern with a variable angle updated according to time.
 
-### Tweening
+## Tweening
 
 Some tags change a bullet state over time (`<changeDirection>`, `<changeSpeed>`, and `<accel>` tags) with a linear interpolation. It will be great to be able to specify what kind of interpolation we want through a new attribute:
 
