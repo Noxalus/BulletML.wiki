@@ -8,11 +8,11 @@ This document presents a list of changes that will improve BulletML and the pars
 
 ## What we can't do with BulletML
 
-It's possible that one or more of these following things are actually possible with BulletML, if it's the case, please tell me how.
+It's possible that one or more of these following things are actually feasible with BulletML, if it's the case, please tell me how.
 
-- Draw specific patterns with bullets like an object or write text
+- Draw specific patterns with bullets like an object or write text => It's not as easy as it sounds, but with `<changeDirection>`, `<changeSpeed>` and `<wait>` tags, we can draw almost everything.
 - Fire ellipsis or perform some 3D like effect
-- Fire sequence bullets simultaneously (if we want to fire left and right spirals at the same time)
+- Fire sequence bullets simultaneously (if we want to fire left and right spirals at the same time for instance) => It's possible using multiple `<action label="top#"></action>` tags, but it's limited to the pattern's beginning.
 
 ## FPS independent
  
