@@ -183,7 +183,7 @@ BulletML is very clever and simple to use, especially because it's possible to m
 
 ### Tweening
 
-Some tags change a bullet state over time (`<changeDirection>`, `<changeSpeed>`, and `<accel> tags) with a linear interpolation. It will be great to be able to specify what kind of interpolation we want through a new attribute:
+Some tags change a bullet state over time (`<changeDirection>`, `<changeSpeed>`, and `<accel>` tags) with a linear interpolation. It will be great to be able to specify what kind of interpolation we want through a new attribute:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" ?>
