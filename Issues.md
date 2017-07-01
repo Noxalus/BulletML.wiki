@@ -55,7 +55,7 @@ Example:
 </bulletml>
 ```
 
-## 
+## Sequence type direction issue with child `<fire>` tag located into `<action>` tag (from a `<bullet>` tag)
 
 ```
 <?xml version="1.0" ?>
@@ -76,7 +76,7 @@ Example:
               </changeDirection>
               <wait>100</wait>
               <vanish />
-              <fire>
+              <fire> <!-- <-- Remove this <fire> will make the script work as expected -->
                 <bullet />
               </fire>
             </action>
