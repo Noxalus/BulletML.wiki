@@ -57,7 +57,7 @@ Example:
 
 ## Sequence type direction issue with child `<fire>` tag located into `<action>` tag (from a `<bullet>` tag)
 
-```
+```xml
 <?xml version="1.0" ?>
 <!DOCTYPE bulletml SYSTEM "bulletml.dtd">
 <bulletml>
