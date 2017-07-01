@@ -68,10 +68,10 @@ Example:
         <fire>
           <bullet>
             <direction type="sequence">45</direction>
-            <speed>1</speed>
+            <speed>10</speed>
             <action>
               <changeDirection>
-                <direction type="relative">360</direction>
+                <direction type="relative">36</direction>
                 <term>100</term>
               </changeDirection>
               <wait>100</wait>
