@@ -54,3 +54,36 @@ Example:
   </action>
 </bulletml>
 ```
+
+## 
+
+```
+<?xml version="1.0" ?>
+<!DOCTYPE bulletml SYSTEM "bulletml.dtd">
+<bulletml>
+  <action label="top">
+    <repeat>
+      <times>8</times>
+      <action>
+        <fire>
+          <bullet>
+            <direction type="sequence">45</direction>
+            <speed>1</speed>
+            <action>
+              <changeDirection>
+                <direction type="relative">360</direction>
+                <term>100</term>
+              </changeDirection>
+              <wait>100</wait>
+              <vanish />
+              <fire>
+                <bullet />
+              </fire>
+            </action>
+          </bullet>
+        </fire>
+      </action>
+    </repeat>
+  </action>
+</bulletml>
+```
